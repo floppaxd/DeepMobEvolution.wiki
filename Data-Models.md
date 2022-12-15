@@ -1,4 +1,4 @@
-Data Models are stored in `DataModels.json` in your `*/config/DeepMobEvolution` folder. These define what data models are appear in game.
+Data Models are stored in `DataModels.json` in your `*/config/DeepMobEvolution` folder.
 
 
 # Variables
