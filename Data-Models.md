@@ -27,7 +27,7 @@ Data Models are stored in `DataModels.json` in your `*/config/DeepMobEvolution` 
 `entityOffsetY`: controls the offset of the enitiy as it appears in the deep learner. <br/>
 
 # Examples
-## Guardian of gaia
+## Guardian of Gaia
 ```  
   {
     "id": "gaiaguardian",
