@@ -102,7 +102,7 @@ Data Models are stored in `DataModels.json` in your `*/config/DeepMobEvolution` 
 ```
 
 ## Knockoff Void Ore Miner
-An example of not filling in the "mob" tags"
+An example of not filling in the "mob" tags:
 ```  
   {
     "id": "overworldores",
