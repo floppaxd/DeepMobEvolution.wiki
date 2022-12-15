@@ -6,7 +6,7 @@ Living Matter types are stored in `LivingMatter.json` in your `*/config/DeepMobE
 `displayColor`: The color that displayName is colored with. Refer to [this](https://www.digminecraft.com/lists/color_list_pc.php) for a full list of options. <br/>
 `xpValue`: The amount of XP earned from consuming a living matter of this type. <br/>
 
-# Examples 
+# Example
 ```
 {
     "id": "aether",
