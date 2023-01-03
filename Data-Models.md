@@ -7,7 +7,7 @@ Data Models are stored in `DataModels.json` in your `*/config/DeepMobEvolution` 
 `mod`: Optional, will check to see if a mod with this mod ID is loaded, if not, it is disabled. <br/>
 `displayName`: The Name that will appear ingame on the data model, deep learner, etc. <br/>
 `displayNamePlural`: Optional, use if the plural form of the displayName doesn't follow the standard rule of adding an "s". <br/>
-`livingMatter`: The ID of the living matter to be used with this model <br/>
+`livingMatter`: The ID of the living matter to be used with this model, refer to the living matter page on how to add custom matter types. <br/>
 `simulationRFCost`: Energy cost per tick when simulating this data model. <br/>
 `craftingIngredients`: Item(s) used in combination with a blank data model to craft this data model. <br/>
 `associatedMobs`: Mob(s) that, when killed, will give this data model data. Can be left blank. <br/>
